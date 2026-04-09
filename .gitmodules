@@ -206,3 +206,6 @@
 [submodule "syntaxes/zig"]
 	path = syntaxes/zig
 	url = https://github.com/ziglang/sublime-zig-language.git
+[submodule "syntaxes/moonbit"]
+	path = syntaxes/moonbit
+	url = https://github.com/hyrious/moonbit-syntax-highlight.git
